@@ -77,11 +77,13 @@ Interactive API documentation is available at `http://localhost:8000/docs`.
 
 ## Tests and 10-question evaluation
 
-Run the unit and API tests:
+Run the unit and API tests. To save a machine-readable JUnit report:
 
 ```powershell
-pytest
+python -m pytest -q --junitxml=test-results.xml
 ```
+
+The test cases are in `tests/`; the latest saved run is `test-results.xml`.
 
 `evaluation_questions.json` contains ten handbook-specific questions. Test the actual retriever and page citations without using the LLM:
 
